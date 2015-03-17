@@ -12,3 +12,5 @@ http://mathscinet.ru/robots/for/arm/index.php?help=0
 http://habrahabr.ru/company/tod/blog/216681/
 
 
+Размеры сервомотора
+https://www.servocity.com/html/hs-485hb_servo.html#.VQg6TN-uM8r
