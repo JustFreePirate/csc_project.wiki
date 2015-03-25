@@ -18,3 +18,7 @@ https://www.servocity.com/html/hs-485hb_servo.html#.VQg6TN-uM8r
 
 интересная конструкция
 http://www.youtube.com/watch?v=mBw6XPRyMpQ
+
+
+проблемы при конвертации из .blend в .stl
+http://can-touch.ru/blog/3d-faili-v-programme-blender/
